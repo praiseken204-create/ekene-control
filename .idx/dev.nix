@@ -10,6 +10,7 @@
     # pkgs.python311Packages.pip
     # pkgs.nodejs_22
     # pkgs.nodePackages.nodemon
+    pkgs.opencoder # A tool for code generation, assuming you meant opencoder
   ];
   # Sets environment variables in the workspace
   env = {};
